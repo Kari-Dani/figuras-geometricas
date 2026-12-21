@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200">
+  <circle cx="150" cy="100" r="80" fill="#fce7f3" stroke="#ec4899" stroke-width="3"/>
+  <line x1="70" y1="100" x2="230" y2="100" stroke="#be185d" stroke-width="2"/>
+  <line x1="150" y1="100" x2="206" y2="43" stroke="#db2777" stroke-width="3"/>
+  <text x="185" y="62" font-size="16" fill="#be185d">r</text>
+  <text x="145" y="120" font-size="16" fill="#be185d">d</text>
+  <text x="20" y="30" font-size="14" fill="#831843">P = 2 · π · r</text>
+</svg>

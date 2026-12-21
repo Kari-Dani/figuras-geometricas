@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200">
+  <polygon points="60,170 250,170 140,30" fill="#fce7f3" stroke="#ec4899" stroke-width="3"/>
+  <line x1="140" y1="30" x2="140" y2="170" stroke="#be185d" stroke-width="2" stroke-dasharray="4"/>
+  <text x="80" y="95" font-size="16" fill="#be185d">a</text>
+  <text x="190" y="95" font-size="16" fill="#be185d">c</text>
+  <text x="150" y="190" font-size="16" fill="#be185d">b</text>
+  <text x="145" y="110" font-size="14" fill="#831843">h</text>
+  <text x="20" y="25" font-size="14" fill="#831843">p = a + b + c</text>
+</svg>

@@ -1,0 +1,5 @@
+// Limita el tamaño de la imagen para que no ocupe toda la pantalla
+ion-img {
+  max-width: 450px;
+  margin: 0 auto; // centra la imagen dentro de la tarjeta
+}
